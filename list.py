@@ -1,0 +1,11 @@
+"""l1=[1,2,8]
+print(l1.append(5))
+print("append",l1)
+l1.insert(0,10)
+print("inster",l1)
+l1.extend([6,7,3])
+print("extend",l1)
+print("reverse",l1[::-1])
+print("sort",sorted(l1))"""
+l2=[[1,2],[3,4],[5,6,[7,8,9]]]
+print(l2[2][2][1])
